@@ -1,0 +1,9 @@
+# Entorno virtual
+venv/
+
+# Archivos compilados
+*.pyc
+__pycache__/
+
+# Archivos sensibles
+.env
